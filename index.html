@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商家评价中转页面</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>商家评价</h1>
+            <p>请选择您想查看的商家</p>
+        </header>
+        
+        <main>
+            <div class="cards-container">
+                <!-- 美团评价卡片 -->
+                <div class="card meituan" data-url="http://dpurl.cn/Spqtjnaz">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF5000"/>
+                            <text x="50" y="60" font-size="30" fill="white" text-anchor="middle" font-weight="bold">美团</text>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <h3>美团</h3>
+                        <p class="description">去美团评价该商家</p>
+                    </div>
+                </div>
+                
+                <!-- 大众点评评价卡片 -->
+                <div class="card dianping" data-url="https://www.dianping.com/shop/k3ZbV7SZiJdS33o8">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#E61C23"/>
+                            <text x="50" y="60" font-size="24" fill="white" text-anchor="middle" font-weight="bold">点评</text>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <h3>大众点评</h3>
+                        <p class="description">去大众点评评价该商家</p>
+                    </div>
+                </div>
+                
+                <!-- 抖音评价卡片 -->
+                <div class="card douyin" data-url="https://www.douyin.com/shop/65432187/reviews">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#000000"/>
+                            <path d="M65 40C68 43 70 48 70 55C70 62 68 67 65 70C62 67 60 62 60 55C60 48 62 43 65 40Z" fill="#FE2C55"/>
+                            <path d="M45 40C48 43 50 48 50 55C50 62 48 67 45 70C42 67 40 62 40 55C40 48 42 43 45 40Z" fill="#FE2C55"/>
+                            <path d="M35 60C35 60 37 70 45 75C53 80 65 75 70 65C75 55 65 50 60 50" stroke="#FE2C55" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <h3>抖音</h3>
+                        <p class="description">去抖音评价该商家</p>
+                    </div>
+                </div>
+                
+                <!-- 饿了么评价卡片 -->
+                <div class="card eleme" data-url="https://www.ele.me/shop/98765432/evaluation">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#1A94FF"/>
+                            <text x="50" y="60" font-size="28" fill="white" text-anchor="middle" font-weight="bold">饿了么</text>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <h3>饿了么</h3>
+                        <p class="description">去饿了么评价该商家</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 商家评价中转平台</p>
+        </footer>
+    </div>
+</body>
+</html>
